@@ -4,7 +4,7 @@ import axios from "axios";
 import styles from "./PortfolioViewPage.module.css";
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || "http://backend-mariam-485b.vercel.app";
+  import.meta.env.VITE_API_BASE_URL || "https://backend-mariam-485b.vercel.app";
 
 function formatPeriod(startDate, endDate) {
   const formatMonthYear = (iso) => {

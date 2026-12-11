@@ -1,5 +1,5 @@
 
-const API_URL = "http://backend-mariam-485b.vercel.app/api";
+const API_URL = "https://backend-mariam-485b.vercel.app/api";
 
 export const createPortfolio = async (portfolioData, token) => {
   const response = await fetch(`${API_URL}/portfolios`, {
