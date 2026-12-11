@@ -12,7 +12,7 @@ import AIFilledButton from "../AIFilledButton/AIFilledButton";
 import { z } from "zod";
 import PortfolioPreview from "../PortfolioPreview/PortfolioPreview";
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "http://backend-mariam-485b.vercel.app/api";
 
 const optionalUrl = z.union([
   z.string().trim().url("Please enter a valid URL"),

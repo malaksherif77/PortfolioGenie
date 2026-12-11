@@ -1,6 +1,6 @@
 // import { extractCvTextFromFile, extractCvInsights } from "./aiAssistService";
 
-// const API_URL = "http://localhost:5000/api";
+// const API_URL = "http://backend-mariam-485b.vercel.app/api";
 // const USE_MOCK = true;
 
 // export const parseCv = async (file, token) => {
