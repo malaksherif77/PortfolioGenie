@@ -1,7 +1,7 @@
 import styles from "./how_it_works.module.css";
 
 
-const VIDEO_SRC = "/Howitwork.mp4";
+const VIDEO_SRC = "https://res.cloudinary.com/scvy3opu/video/upload/v1797024776/Screen_Recording_2026-12-11_121146-compressed.mp4";
 
 const isFile = /\.(mp4|webm|ogg)$/i.test(VIDEO_SRC);
 
