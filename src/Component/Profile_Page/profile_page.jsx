@@ -20,7 +20,7 @@ function PortfolioCard({ portfolio, token, onDelete, onCopyLink, onShowToast }) 
   const menuRef = useRef(null);
 
   const portfolioId = portfolio.id || portfolio._id;
-
+  const publicId = portfolio.slug || portfolioId;
   useEffect(() => {
     if (!menuOpen) return undefined;
 

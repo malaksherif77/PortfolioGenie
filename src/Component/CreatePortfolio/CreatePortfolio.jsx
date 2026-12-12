@@ -156,7 +156,6 @@ function CreatePortfolio() {
   const [saveMessage, setSaveMessage] = useState("");
   const [saveMessageType, setSaveMessageType] = useState("");
 
-  // Profile image URL + upload/hover states
   const [profileImage, setProfileImage] = useState("");
   const [uploadingImage, setUploadingImage] = useState(false);
   const [isAvatarHovered, setIsAvatarHovered] = useState(false);
@@ -552,6 +551,7 @@ function CreatePortfolio() {
       console.log("Portfolio saved:", portfolio);
       setSaveMessage("Portfolio saved successfully!");
       setSaveMessageType("success");
+      
     } catch (error) {
       console.error("Save error:", error);
       setSaveMessage(error.message || "Failed to save portfolio.");
